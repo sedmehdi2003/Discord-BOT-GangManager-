@@ -1,0 +1,8 @@
+DEBUG:discord.client:on_reaction_add has successfully been registered as an event
+DEBUG:discord.client:on_reaction_remove has successfully been registered as an event
+DEBUG:discord.client:on_ready has successfully been registered as an event
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 5e38d6c8c5a1c5489927068abba8a358).
+INFO:discord.gateway:Shard ID None has successfully RESUMED session 5e38d6c8c5a1c5489927068abba8a358.
+INFO:discord.gateway:Shard ID None has successfully RESUMED session 5e38d6c8c5a1c5489927068abba8a358.
